@@ -1,0 +1,72 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< mg.parking:parking-backend >---------------------
+[INFO] Building parking-backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.7:run (default-cli) > test-compile @ parking-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ parking-backend ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ parking-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ parking-backend ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ parking-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.7:run (default-cli) < test-compile @ parking-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.7:run (default-cli) @ parking-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-12-08T13:49:34.019+03:00  INFO 16804 --- [parking-backend] [           main] mg.parking.ParkingApplication            : Starting ParkingApplication using Java 21.0.12.1 with PID 16804 (D:\parking-app\backend\target\classes started by ONeil in D:\parking-app\backend)
+2026-12-08T13:49:34.025+03:00  INFO 16804 --- [parking-backend] [           main] mg.parking.ParkingApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T13:49:36.538+03:00  INFO 16804 --- [parking-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T13:49:36.830+03:00  INFO 16804 --- [parking-backend] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 267 ms. Found 7 JPA repository interfaces.
+2026-12-08T13:49:38.523+03:00  INFO 16804 --- [parking-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-08T13:49:38.548+03:00  INFO 16804 --- [parking-backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T13:49:38.548+03:00  INFO 16804 --- [parking-backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-08T13:49:38.653+03:00  INFO 16804 --- [parking-backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T13:49:38.656+03:00  INFO 16804 --- [parking-backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4503 ms
+2026-12-08T13:49:39.025+03:00  INFO 16804 --- [parking-backend] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-08T13:49:39.114+03:00  INFO 16804 --- [parking-backend] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2026-12-08T13:49:39.173+03:00  INFO 16804 --- [parking-backend] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-08T13:49:40.012+03:00  INFO 16804 --- [parking-backend] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T13:49:40.077+03:00  INFO 16804 --- [parking-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T13:49:40.683+03:00  INFO 16804 --- [parking-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/parkingdb user=SA
+2026-12-08T13:49:40.687+03:00  INFO 16804 --- [parking-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T13:49:40.811+03:00  INFO 16804 --- [parking-backend] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T13:49:43.397+03:00  INFO 16804 --- [parking-backend] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T13:49:43.552+03:00  INFO 16804 --- [parking-backend] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T13:49:44.122+03:00  INFO 16804 --- [parking-backend] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-08T13:49:50.555+03:00  INFO 16804 --- [parking-backend] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name appUserDetailsService
+2026-12-08T13:49:51.346+03:00  INFO 16804 --- [parking-backend] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/parkingdb'
+2026-12-08T13:49:51.570+03:00  INFO 16804 --- [parking-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-08T13:49:51.587+03:00  INFO 16804 --- [parking-backend] [           main] mg.parking.ParkingApplication            : Started ParkingApplication in 18.566 seconds (process running for 19.35)
+2026-12-08T13:49:51.786+03:00  INFO 16804 --- [parking-backend] [           main] mg.parking.config.DataInitializer        : Données existantes détectées : initialisation ignorée.
+2026-12-08T13:49:53.813+03:00  INFO 16804 --- [parking-backend] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T13:49:53.813+03:00  INFO 16804 --- [parking-backend] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T13:49:53.816+03:00  INFO 16804 --- [parking-backend] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms

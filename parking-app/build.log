@@ -1,0 +1,16 @@
+
+> frontend@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-3U7VZ5SU.js    | main          | 520.96 kB |               122.22 kB
+styles-XZIJZ7HZ.css | styles        |  32.35 kB |                 6.33 kB
+
+                    | Initial total | 553.32 kB |               128.56 kB
+
+Application bundle generation complete. [16.605 seconds] - 2026-12-08T10:47:06.017Z
+
+Output location: D:\parking-app\frontend\dist\frontend
+

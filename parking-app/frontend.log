@@ -1,0 +1,26 @@
+
+> frontend@0.0.0 start
+> ng serve --host 127.0.0.1 --port 4200
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 633.26 kB | 
+styles.css          | styles        |  40.97 kB | 
+
+                    | Initial total | 674.23 kB
+
+Application bundle generation complete. [12.124 seconds] - 2026-12-08T10:38:33.819Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4200[22m/[39m
+[2m13:38:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [optimizer] bundling dependencies...
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 631.63 kB | 
+
+Application bundle generation complete. [1.513 seconds] - 2026-12-08T10:45:21.386Z
+
+Component update sent to client(s).
